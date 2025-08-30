@@ -2,6 +2,8 @@
 
 A modern, responsive single-page application that helps users select the optimal GPU configuration for running large language model inference workloads. The application analyzes user requirements including model specifications, performance targets, and optimization preferences to recommend the top 3 GPU options with detailed cost, latency, and throughput metrics.
 
+<img width="1023" height="1294" alt="Screenshot 2025-08-08 at 2 37 42 PM" src="https://github.com/user-attachments/assets/b2239243-6de3-4b5e-812c-ab2189c58c47" />
+
 ## Features
 
 - **Intelligent GPU Recommendations**: Get top 3 GPU recommendations based on your specific requirements using scientific memory calculations and weighted scoring algorithms
